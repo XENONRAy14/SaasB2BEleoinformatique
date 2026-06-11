@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "db:types": "supabase gen types typescript --project-id YOUR_PROJECT_ID > lib/types/database.types.ts",
+    "stripe:listen": "stripe listen --forward-to localhost:3000/api/webhooks/stripe",
+    "test:webhook": "stripe trigger checkout.session.completed"
+  }
+}
